@@ -1,7 +1,6 @@
-# Compatible Bluetooth Devices
 To be extended...
 
-## USB Dongles
+# USB Dongles
 Hardware ID | Information | Name | Shop
 ----------- | ----------- | ---- | ----
 `USB\VID_0461&PID_4D75` | [driveridentifier](https://encrypted.google.com/search?q=site%3Adriveridentifier.com+%22USB%5CVID_0461%26PID_4D75+Device+ID+matches%22) / [driverlookup](https://driverlookup.com/hardware-id/usb/vid_0461&pid_4D75) / [usb.ids](https://usb-ids.gowdy.us/read/UD/0461/4D75) | [Rocketfish™ Bluetooth USB Adapter RF-FLBTAD](http://deutsch.rocketfishproducts.de/products/computer-accessories/RF-FLBTAD.html) | [Google](https://encrypted.google.com/search?q=RF-FLBTAD&tbm=shop)
@@ -12,7 +11,7 @@ Hardware ID | Information | Name | Shop
 `USB\VID_0E5E&PID_6622` | [driveridentifier](https://encrypted.google.com/search?q=site%3Adriveridentifier.com+%22USB%5CVID_0E5E%26PID_6622+Device+ID+matches%22) / [driverlookup](https://driverlookup.com/hardware-id/usb/vid_0E5E&pid_6622) / [usb.ids](https://usb-ids.gowdy.us/read/UD/0E5E/6622) | Conwise CW6622
 `USB\VID_1131&PID_1001` | [driveridentifier](https://encrypted.google.com/search?q=site%3Adriveridentifier.com+%22USB%5CVID_1131%26PID_1001+Device+ID+matches%22) / [driverlookup](https://driverlookup.com/hardware-id/usb/vid_1131&pid_1001) / [usb.ids](https://usb-ids.gowdy.us/read/UD/1131/1001) | ISSC KY-BT100
 
-## Integrated Modules/Chips in Notebooks or other Devices
+# Integrated Modules/Chips in Notebooks or other Devices
 Hardware ID | Information | Name
 ----------- | ----------- | ----
 `USB\VID_03F0&PID_231D` | [driveridentifier](https://encrypted.google.com/search?q=site%3Adriveridentifier.com+%22USB%5CVID_03F0%26PID_231D+Device+ID+matches%22) / [driverlookup](https://driverlookup.com/hardware-id/usb/vid_03F0&pid_231D) / [usb.ids](https://usb-ids.gowdy.us/read/UD/03F0/231D) | HP Integrated module with Bluetooth wireless technology (Broadcom BCM2070)
@@ -71,7 +70,7 @@ Hardware ID | Information | Name
 `USB\VID_8086&PID_0189` | [driveridentifier](https://encrypted.google.com/search?q=site%3Adriveridentifier.com+%22USB%5CVID_8086%26PID_0189+Device+ID+matches%22) / [driverlookup](https://driverlookup.com/hardware-id/usb/vid_8086&pid_0189) / [usb.ids](https://usb-ids.gowdy.us/read/UD/8086/0189) | [Intel Centrino Advanced-N 6230 Bluetooth adapter](http://geizhals.at/?fs=intel+centrino+advanced-n+6230)
 `USB\VID_8087&PID_07DA` | [driveridentifier](https://encrypted.google.com/search?q=site%3Adriveridentifier.com+%22USB%5CVID_8087%26PID_07DA+Device+ID+matches%22) / [driverlookup](https://driverlookup.com/hardware-id/usb/vid_8087&pid_07DA) / [usb.ids](https://usb-ids.gowdy.us/read/UD/8087/07DA) | Intel Centrino Wireless Bluetooth 4.0 + High Speed Adapter
 
-## Unknown Devices
+# Unknown Devices
 Hardware ID | Information | Name
 ----------- | ----------- | ----
 `USB\VID_045E&PID_3500` | [driveridentifier](https://encrypted.google.com/search?q=site%3Adriveridentifier.com+%22USB%5CVID_045E%26PID_3500+Device+ID+matches%22) / [driverlookup](https://driverlookup.com/hardware-id/usb/vid_045E&pid_3500) / [usb.ids](https://usb-ids.gowdy.us/read/UD/045E/3500) |
