@@ -1,4 +1,4 @@
-# Utilizing pressure sensitive buttons on the DualShock 3
+# Utilizing pressure sensitive buttons of the DualShock 3 in PCSX2
 
 ![](http://nefarius.at/wp-content/uploads/2013/12/settings.ico)
 
