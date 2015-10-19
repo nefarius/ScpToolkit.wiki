@@ -18,10 +18,10 @@ Work in progress
 Launch PCSX2. You should be greeted by the initial configuration wizard:
 ![](http://nefarius.at/wp-content/uploads/2013/12/20-10-_2015_00-05-40.png)
 
-Make sure the `LilyPad SCP` plugin is selected under PAD and hit `Configure...` Then only the Keyboard and the DualShock 3 should be visible in the device list:
+Make sure the `LilyPad SCP` plugin is selected under PAD and hit `Configure...`:
 ![](http://nefarius.at/wp-content/uploads/2013/12/20-10-_2015_00-05-56.png)
 
-Under `Game Device APIs` untick `XInput` and tick `DualShock 3`:
+Under `Game Device APIs` untick `XInput` and tick `DualShock 3`, then only the Keyboard and the DualShock 3 should be visible in the device list:
 ![](http://nefarius.at/wp-content/uploads/2013/12/20-10-_2015_00-06-36.png)
 
 ![](http://nefarius.at/wp-content/uploads/2013/12/20-10-_2015_00-09-37.png)
