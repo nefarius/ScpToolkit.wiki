@@ -1,5 +1,22 @@
 # Utilizing pressure sensitive buttons of the DualShock 3 in PCSX2
 
+Work in progress
+
+## Automated process
 ![](http://nefarius.at/wp-content/uploads/2013/12/settings.ico)
 
 ![](http://nefarius.at/wp-content/uploads/2013/12/19-10-_2015_23-55-06.png)
+
+## Manual steps
+1. Browse to your ScpToolkit installation folder, then to the sub-folder `XInput\x86`
+1. Copy all files in this directory to the root of your PCSX2 installation folder (e.g. `C:\Program Files (x86)\PCSX2 1.2.1`)
+1. In the PCSX2 sub-folder `Plugins` delete the file `lilypad-rXXXX.dll` or rename **its extension to something else but `.dll`!**
+1. Copy `LilyPad-Scp-r5875.dll` from the `LilyPad` sub-folder (ScpToolkit) to the `Plugins` directory of PCSX2
+
+![](http://nefarius.at/wp-content/uploads/2013/12/20-10-_2015_00-05-40.png)
+
+![](http://nefarius.at/wp-content/uploads/2013/12/20-10-_2015_00-05-56.png)
+
+![](http://nefarius.at/wp-content/uploads/2013/12/20-10-_2015_00-06-36.png)
+
+![](http://nefarius.at/wp-content/uploads/2013/12/20-10-_2015_00-09-37.png)
