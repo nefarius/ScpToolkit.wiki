@@ -1,0 +1,1 @@
+![](http://nefarius.at/wp-content/uploads/2013/12/settings.ico)
