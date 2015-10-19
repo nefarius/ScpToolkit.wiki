@@ -15,11 +15,13 @@ Work in progress
 1. Copy `LilyPad-Scp-r5875.dll` from the `LilyPad` sub-folder (ScpToolkit) to the `Plugins` directory of PCSX2
 
 ### Configuration
-
+Launch PCSX2. You should be greeted by the initial configuration wizard:
 ![](http://nefarius.at/wp-content/uploads/2013/12/20-10-_2015_00-05-40.png)
 
+Make sure the `LilyPad SCP` plugin is selected under PAD and hit `Configure...`
 ![](http://nefarius.at/wp-content/uploads/2013/12/20-10-_2015_00-05-56.png)
 
+Under `Game Device APIs` untick `XInput` and tick `DualShock 3`:
 ![](http://nefarius.at/wp-content/uploads/2013/12/20-10-_2015_00-06-36.png)
 
 ![](http://nefarius.at/wp-content/uploads/2013/12/20-10-_2015_00-09-37.png)
