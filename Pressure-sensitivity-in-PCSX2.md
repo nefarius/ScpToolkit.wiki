@@ -28,5 +28,6 @@ Under `Game Device APIs` untick `XInput` and tick `DualShock 3`, then only the K
 
 ## Demo Video
 Have a laugh at the author playing Mad Maestro! and failing at the very last second...
+
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=e0M3-oVvh0M" target="_blank"><img src="http://img.youtube.com/vi/e0M3-oVvh0M/0.jpg" 
 alt="Mad Maestro" width="240" height="180" border="10" /></a>
