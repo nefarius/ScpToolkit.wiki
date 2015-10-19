@@ -1,4 +1,4 @@
-# Work in progress
+# Utilizing pressure sensitive buttons on the DualShock 3
 
 ![](http://nefarius.at/wp-content/uploads/2013/12/settings.ico)
 
