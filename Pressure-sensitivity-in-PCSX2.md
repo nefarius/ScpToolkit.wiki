@@ -14,7 +14,7 @@ Work in progress
 1. In the PCSX2 sub-folder `Plugins` delete the file `lilypad-rXXXX.dll` or rename **its extension to something else but `.dll`!**
 1. Copy `LilyPad-Scp-r5875.dll` from the `LilyPad` sub-folder (ScpToolkit) to the `Plugins` directory of PCSX2
 
-### Configuration
+## Configuration
 Launch PCSX2. You should be greeted by the initial configuration wizard:
 ![](http://nefarius.at/wp-content/uploads/2013/12/20-10-_2015_00-05-40.png)
 
@@ -25,3 +25,6 @@ Under `Game Device APIs` untick `XInput` and tick `DualShock 3`, then only the K
 ![](http://nefarius.at/wp-content/uploads/2013/12/20-10-_2015_00-06-36.png)
 
 ![](http://nefarius.at/wp-content/uploads/2013/12/20-10-_2015_00-09-37.png)
+
+## Demo Video
+[Have a laugh at the author playing Mad Maestro! and failing at the very last second...](https://www.youtube.com/watch?v=e0M3-oVvh0M&feature=youtu.be)
