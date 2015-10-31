@@ -8,7 +8,7 @@ Some games like [Mad Maestro!](https://en.wikipedia.org/wiki/Mad_Maestro!) or th
 The installation of the modification is pretty straight forward, you can either chose the automated or the manual approach (where the automated one is in fact identical to the manual steps).
 
 ### Automated process
-![](http://nefarius.at/wp-content/uploads/2013/12/settings.ico)
+Launch the `ScpToolkit Settings Manager`:
 
 ![](http://nefarius.at/wp-content/uploads/2013/12/19-10-_2015_23-55-06.png)
 
