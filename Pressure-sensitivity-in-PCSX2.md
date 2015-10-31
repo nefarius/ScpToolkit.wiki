@@ -8,9 +8,11 @@ Some games like [Mad Maestro!](https://en.wikipedia.org/wiki/Mad_Maestro!) or th
 The installation of the modification is pretty straight forward, you can either chose the automated or the manual approach (where the automated one is in fact identical to the manual steps).
 
 ### Automated process
-Launch the `ScpToolkit Settings Manager`:
+Launch the `ScpToolkit Settings Manager` and switch to the `PCSX2 settings` section:
 
 ![](http://nefarius.at/wp-content/uploads/2013/12/19-10-_2015_23-55-06.png)
+
+Here you have to specify the PCSX2 installation path and hit `Enable` afterwards. That's it!
 
 ### Manual steps
 1. Browse to your ScpToolkit installation folder, then to the sub-folder `XInput\x86`
