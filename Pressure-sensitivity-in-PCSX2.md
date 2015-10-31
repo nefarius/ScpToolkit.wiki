@@ -2,6 +2,7 @@
 Some games like [Mad Maestro!](https://en.wikipedia.org/wiki/Mad_Maestro!) or the [Metal Gear Solid 3](https://de.wikipedia.org/wiki/Metal_Gear_Solid_3:_Snake_Eater) titles utilize the PlayStation 2's pressure sensitive buttons missing on many 3rd party gamepads. To play them with your DualShock 3 appropriately the ScpToolkit includes a modified [LilyPad](http://wiki.pcsx2.net/index.php/LilyPad) plugin and a custom XInput proxy DLL, allowing the analog values of the button states to be reflected within the emulator.
 
 ## Installation
+The installation of the modification is pretty straight forward, you can either chose the automated or the manual approach (where the automated one is in fact identical to the manual steps).
 
 ### Automated process
 ![](http://nefarius.at/wp-content/uploads/2013/12/settings.ico)
