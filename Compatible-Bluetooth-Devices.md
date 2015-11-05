@@ -1,4 +1,4 @@
-To be extended...
+Bluetooth Host devices known to work in conjunction with the ScpToolkit are listed below. Do bear in mind that these aren't the **only** devices you can use. If you own an up-to-date `v4.x` dongle you should be fine!
 
 # USB Dongles
 Hardware ID | Information | Name | Shop
