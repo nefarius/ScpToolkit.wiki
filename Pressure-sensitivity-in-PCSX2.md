@@ -19,6 +19,12 @@ Here you have to specify the PCSX2 installation path and hit `Enable` afterwards
 1. Copy all files in this directory to the root of your PCSX2 installation folder (e.g. `C:\Program Files (x86)\PCSX2 1.2.1`)
 1. In the PCSX2 sub-folder `Plugins` delete the file `lilypad-rXXXX.dll` or rename **its extension to something else but `.dll`!**
 1. Copy `LilyPad-Scp-r5875.dll` from the `LilyPad` sub-folder (ScpToolkit) to the `Plugins` directory of PCSX2
+1. Open `ScpXInput.ini` with a text editor and set the `BinPath` property to your installation folder, like:
+```
+[ScpControl]
+BinPath=C:\Program Files\Nefarius Software Solutions\ScpToolkit
+BinName=ScpControl.dll
+```
 
 ## Configuration
 Launch PCSX2. You should be greeted by the initial configuration wizard:
