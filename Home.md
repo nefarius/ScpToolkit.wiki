@@ -1,1 +1,3 @@
-Welcome to the ScpServer wiki!
+Welcome to the ScpToolkit wiki!
+
+This is a work-in-progress, please come back frequently! =)
