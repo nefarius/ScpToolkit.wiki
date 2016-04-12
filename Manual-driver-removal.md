@@ -16,7 +16,7 @@ Ensure that all devices used by the toolkit are plugged in. Then open the Window
 
 ![](http://content.screencast.com/users/Nefarius/folders/Snagit/media/74dc9603-e9ff-43ad-8c22-26836b7b01bd/04.12.2016-16.10.png)
 
-The next steps depend on the version of the toolkit you had installed. If you have a node called `libusbK USB Devices`, expand it:
+The next steps depends on the version of the toolkit you had installed. If there's a node called `libusbK USB Devices`, expand it:
 
 ![](http://content.screencast.com/users/Nefarius/folders/Snagit/media/0ac4ede7-3731-4284-9761-559a0a819043/04.12.2016-16.35.png)
 
