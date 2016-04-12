@@ -1,4 +1,4 @@
-Work in progress...
+In some circumstances the tools provided by the software might not succeed in automatically (un-)installing/upgrading the drivers needed for the software to function properly. By following the guide below, you can manually clean your system from any toolkit residuals and start over fresh.
 
 # Stop and remove the service
 
