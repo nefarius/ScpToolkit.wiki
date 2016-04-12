@@ -48,6 +48,10 @@ Now the removed devices should get equipped with their proper default drivers an
 
 **If they still appear under `libusbK USB Devices`** you need to repeat these steps multiple times until success, that's because the Windows Driver Store can hold multiple copies of the driver files and re-assign them if not deleted.
 
+Now, if there's a node called `Universal Serial Bus devices`, expand it and repeat the un-installation steps for every device listed:
+
+![](http://content.screencast.com/users/Nefarius/folders/Snagit/media/992243ca-a01b-4e08-93ab-04daa9c72277/04.12.2016-17.42.png)
+
 # Remove virtual bus driver
 
 In Windows Device Manager, expand the `System devices` node:
