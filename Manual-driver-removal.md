@@ -28,6 +28,10 @@ When asked to confirm the removal, don't forget to tick `Delete the driver softw
 
 ![](http://content.screencast.com/users/Nefarius/folders/Snagit/media/a8dc2902-5c87-4137-9286-a258bb8cf501/04.12.2016-16.44.png)
 
-Repeat these steps for every device on the node. Then click the following icon to scan for hardware changes:
+Repeat these steps for every device on the node. **Don't unplug the devices during this process!** Then click the following icon to scan for hardware changes:
 
 ![](http://content.screencast.com/users/Nefarius/folders/Snagit/media/e7a351c9-61a6-4e55-9f02-bcc4132e0c9f/04.12.2016-16.48.png)
+
+Now the removed devices should get equipped with their proper default drivers and the `libusbK USB Devices` node should've vanished.
+
+**If they still appear under `libusbK USB Devices`** you need to repeat these steps multiple times until success, taht's because the Windows Driver Store can hold multiple copies of the driver files and re-assign them if not deleted.
