@@ -1,5 +1,7 @@
 Work in progress...
 
+# Remove Bluetooth and/or controller device drivers
+
 Open the `Run` dialog by either pressing the key combination `Win + R` or via `Run` menu entry in the `Win + X` menu (Windows 8 or later):
 
 ![](http://content.screencast.com/users/Nefarius/folders/Snagit/media/da4a00b7-4950-418d-8984-5ebf669a5240/04.12.2016-16.12.png)
