@@ -34,4 +34,4 @@ Repeat these steps for every device on the node. **Don't unplug the devices duri
 
 Now the removed devices should get equipped with their proper default drivers and the `libusbK USB Devices` node should've vanished.
 
-**If they still appear under `libusbK USB Devices`** you need to repeat these steps multiple times until success, taht's because the Windows Driver Store can hold multiple copies of the driver files and re-assign them if not deleted.
+**If they still appear under `libusbK USB Devices`** you need to repeat these steps multiple times until success, that's because the Windows Driver Store can hold multiple copies of the driver files and re-assign them if not deleted.
