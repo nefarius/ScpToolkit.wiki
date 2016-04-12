@@ -1,1 +1,33 @@
-To be filled...
+Work in progress...
+
+Open the `Run` dialog by either pressing the key combination `Win + R` or via `Run` menu entry in the `Win + X` menu (Windows 8 or later):
+
+![](http://content.screencast.com/users/Nefarius/folders/Snagit/media/da4a00b7-4950-418d-8984-5ebf669a5240/04.12.2016-16.12.png)
+
+Type in `services.msc` and click OK:
+
+![](http://content.screencast.com/users/Nefarius/folders/Snagit/media/f19eade4-4baa-4c01-b143-345710c857e6/04.12.2016-16.13.png)
+
+In the Services console, locate the service called `SCP DSx Service` and stop it:
+
+![](http://content.screencast.com/users/Nefarius/folders/Snagit/media/879b5eaa-f640-4e79-98f2-a1875b9379c6/04.12.2016-16.15.png)
+
+Ensure that all devices used by the toolkit are plugged in. Then open the Windows Device Manager (ether via `Win + X` or `Win + R` entering `devmgmt.msc`):
+
+![](http://content.screencast.com/users/Nefarius/folders/Snagit/media/74dc9603-e9ff-43ad-8c22-26836b7b01bd/04.12.2016-16.10.png)
+
+The next steps depend on the version of the toolkit you had installed. If you have a node called `libusbK USB Devices`, expand it:
+
+![](http://content.screencast.com/users/Nefarius/folders/Snagit/media/0ac4ede7-3731-4284-9761-559a0a819043/04.12.2016-16.35.png)
+
+Right-click on every device and select `Uninstall`:
+
+![](http://content.screencast.com/users/Nefarius/folders/Snagit/media/73eac966-f075-43b0-87fd-71c0da6061db/04.12.2016-16.42.png)
+
+When asked to confirm the removal, don't forget to tick `Delete the driver software for this device.`:
+
+![](http://content.screencast.com/users/Nefarius/folders/Snagit/media/a8dc2902-5c87-4137-9286-a258bb8cf501/04.12.2016-16.44.png)
+
+Repeat these steps for every device on the node. Then click the following icon to scan for hardware changes:
+
+![](http://content.screencast.com/users/Nefarius/folders/Snagit/media/e7a351c9-61a6-4e55-9f02-bcc4132e0c9f/04.12.2016-16.48.png)
