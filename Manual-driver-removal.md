@@ -22,7 +22,7 @@ In the upcoming prompt enter `sc delete Ds3Service`:
 
 ![](http://content.screencast.com/users/Nefarius/folders/Snagit/media/e84c77e9-88ce-4e57-8306-1f9488b4c3e9/04.12.2016-17.19.png)
 
-# Remove Bluetooth/Controller device drivers
+# Remove device drivers
 
 Ensure that all devices used by the toolkit are plugged in. Then open the Windows Device Manager (ether via `Win + X` or `Win + R` entering `devmgmt.msc`):
 
