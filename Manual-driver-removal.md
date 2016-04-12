@@ -1,6 +1,6 @@
 Work in progress...
 
-# Remove Bluetooth and/or controller device drivers
+# Stop and remove the service
 
 Open the `Run` dialog by either pressing the key combination `Win + R` or via `Run` menu entry in the `Win + X` menu (Windows 8 or later):
 
@@ -13,6 +13,16 @@ Type in `services.msc` and click OK:
 In the Services console, locate the service called `SCP DSx Service` and stop it:
 
 ![](http://content.screencast.com/users/Nefarius/folders/Snagit/media/879b5eaa-f640-4e79-98f2-a1875b9379c6/04.12.2016-16.15.png)
+
+Open an elevated command prompt:
+
+![](http://content.screencast.com/users/Nefarius/folders/Snagit/media/9235afd9-66e9-44fa-bded-5118648f7dba/04.12.2016-17.17.png)
+
+In the upcoming prompt enter `sc delete Ds3Service`:
+
+![](http://content.screencast.com/users/Nefarius/folders/Snagit/media/e84c77e9-88ce-4e57-8306-1f9488b4c3e9/04.12.2016-17.19.png)
+
+# Remove Bluetooth/Controller device drivers
 
 Ensure that all devices used by the toolkit are plugged in. Then open the Windows Device Manager (ether via `Win + X` or `Win + R` entering `devmgmt.msc`):
 
@@ -37,3 +47,23 @@ Repeat these steps for every device on the node. **Don't unplug the devices duri
 Now the removed devices should get equipped with their proper default drivers and the `libusbK USB Devices` node should've vanished.
 
 **If they still appear under `libusbK USB Devices`** you need to repeat these steps multiple times until success, that's because the Windows Driver Store can hold multiple copies of the driver files and re-assign them if not deleted.
+
+# Remove virtual bus driver
+
+In Windows Device Manager, expand the `System devices` node:
+
+![](http://content.screencast.com/users/Nefarius/folders/Snagit/media/5b21616a-5abc-486d-b27b-c1c659a2c4d3/04.12.2016-17.00.png)
+
+Scroll down 'till you locate a device called `Scp Virtual Bus Driver`:
+
+![](http://content.screencast.com/users/Nefarius/folders/Snagit/media/71e32ef0-5073-4a4b-8323-a65a501dae3c/04.12.2016-17.04.png)
+
+Right-click it an `Uninstall`:
+
+![](http://content.screencast.com/users/Nefarius/folders/Snagit/media/193e3692-a072-46fa-9e2e-11aca3d86790/04.12.2016-17.05.png)
+
+Don't forget the check-box:
+
+![](http://content.screencast.com/users/Nefarius/folders/Snagit/media/217b67e3-e41a-4691-a448-9adb95794496/04.12.2016-17.06.png)
+
+If prompted, please reboot your machine.
