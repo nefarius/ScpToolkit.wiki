@@ -1,5 +1,7 @@
 In some circumstances the tools provided by the software might not succeed in automatically (un-)installing/upgrading the drivers needed for the software to function properly. By following the guide below, you can manually clean your system from any toolkit residuals and start over fresh.
 
+**These steps require administrative rights!**
+
 # Stop and remove the service
 
 Open the `Run` dialog by either pressing the key combination `Win + R` or via `Run` menu entry in the `Win + X` menu (Windows 8 or later):
