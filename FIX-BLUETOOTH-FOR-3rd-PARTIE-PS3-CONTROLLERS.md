@@ -1,6 +1,7 @@
 [**Download the file Click Here!!!!**](http://viid.me/qvnCas)
 
 The file ScpControl.dll here is for the version 1.7.277.16103 so first check if your version is that and this modded file can fix a lot of fake PS3 controllers that one that are being selled as an original one but its not.
+
 **WARNING:** THIS FIX MAYBE NOT WORK FOR EVERY FAKE CONTROLLER AND MAYBE CAN BRAKE THE CONNECTIVITY WITH THE GENUINE ONES, YOU HAVE TO TRY AND TEST.
 BEFORE YOU DID ANY MODIFICATION PLEASE MAKE A BACKUP OF THE FILES YOU HAVE TO CHANGE.
 
