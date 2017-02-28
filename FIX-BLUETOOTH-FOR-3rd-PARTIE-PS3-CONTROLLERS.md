@@ -22,4 +22,4 @@ i.e (HardwareId = USB\VID_0BDA&PID_8723&REV_0200
 So thats all, i expect you all can fix the problems with bluetooth of your controllers with this modded fix just to remember:
 VERSION OF THE FILE IS  **1.7.277.16103** **SO JUST WORK AT THE SAME SCP TOOLKIT VERSION!!!!!!**
 
-**NOTE:** If this modded dll is not working for you maybe your almost original controller is a PANHAI one of the most selled out there, so if is your case **[Download this for PANHAI controllers](http://adf.ly/1keG9V)** (Works on version 1.7.276 and 1.7.77)
+**NOTE:** If this modded dll is not working for you maybe your almost original controller is a PANHAI one of the most selled out there, so if is your case **[Download this for PANHAI controllers](http://adf.ly/1keG9V)** (Works on version 1.7.276 and 1.7.277)
