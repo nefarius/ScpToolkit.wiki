@@ -1,0 +1,1 @@
+[Follow this removal guide!](https://forums.vigem.org/topic/250/scptoolkit-removal-guide) 
